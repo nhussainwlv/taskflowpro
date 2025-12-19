@@ -1,0 +1,19 @@
+/* Focus Mode Styles - Hides distractions for better focus */
+
+body.focus-mode .MuiBottomNavigation-root {
+  display: none !important;
+}
+
+body.focus-mode .MuiAppBar-root {
+  opacity: 0.7;
+  transition: opacity 0.3s;
+}
+
+body.focus-mode .MuiAppBar-root:hover {
+  opacity: 1;
+}
+
+body.focus-mode [data-focus-hide] {
+  display: none !important;
+}
+
